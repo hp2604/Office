@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    background-color: white;
+}
+
+.navbar{
+      background-color: white;
+      display:flex; 
+      flex-direction: row;
+      position: relative;
+      flex-wrap: wrap;
+      height: 20%;
+      gap: 50%;
+      box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;     
+      margin-top: 2px;
+        
+    }
+.nav-heading{
+    font-size: 25px;
+    margin-top: 2%;
+    margin-left: 1%;
+    color:  rgb(245, 107, 57);
+    font-weight: bold;
+
+
+}
+.nav-heading:hover{
+    color: black;
+}
+
+.navlink{
+    width: 30%;
+    color:black; 
+    font-size: 25px;
+    margin-top: 2%;
+    font-weight: bold;
+    display: flex;
+    gap: 10%;
+    flex-wrap: wrap;
+   
+} 
+a{
+    color: black;
+     text-decoration: none;   
+}
+
+
+ a:hover{
+    color: white;
+    background-color: rgb(245, 107, 57);
+    border: 2px white solid;
+    border-radius: 7px;
+  
+} 
+
+
+.header{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(245, 107, 57);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 2%;
+
+}
+
+.header-contain{
+    font-size: 70px;
+    margin-left: 5px;
+    margin-top: 20px;
+}
+.headingOne{
+    color: white;
+}
+
+
+ .header-pic{
+    align-items: end;
+} 
+
+
+/* About Section */
+.about{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+   
+}
+
+.about-heading{
+    font-size: 50px;
+    margin-top: 5%;
+    color: rgb(245, 107, 57);
+    font-weight: bold;
+}
+
+
+
+.about-contain{
+    font-size: 25px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 2%;
+    text-align: justify;
+}
+
+.about-contain::selection{
+    color: white;
+    background-color:rgb(245, 107, 57);
+    
+}
+
+
+
+/* Services Section */
+.service-contain{
+     display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.service-heading{
+    font-size: 50px;
+    margin-top: 5%;
+    color: rgb(245, 107, 57);
+    font-weight: bold;
+
+}
+
+
+.service-card{
+    font-size: 25px;
+    margin-left: 5%;
+    margin-right: 5%;
+    display: flex;
+    gap: 1%;
+    margin-top: 2%;
+    justify-content: center;
+ 
+}
+
+.card-heading{
+    font-weight: bold;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    text-align: center; 
+    color: rgb(245, 107, 57); 
+    background-color: white; 
+}
+.card-one,.card-two,.card-three{
+    border: 2px solid rgb(245, 107, 57);
+    border-radius: 20px;
+    padding-left: 1%;
+    padding-right: 1%;
+    text-align: justify;
+    background-color: rgb(245, 107, 57);
+    color: white; 
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;  
+}
+
+
+.contact-heading{
+    margin-top: 7%;
+    font-size: 50px;
+    text-align: center;
+    color: rgb(245, 107, 57);
+    font-weight: bold;
+}
+.contact-container{
+    display: flex;
+   flex-wrap: wrap;
+    gap: 5%;
+   margin-left: 10%;
+   margin-top: 2%;
+   
+   
+}
+.contact-form{
+    border: 2px solid rgb(245, 107, 57);
+    font-size: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-bottom: 10px;
+    width: 30%;
+   
+}
+
+.form-heading,.contact-info-heading,.contact-social-media-heading{
+    color: rgb(245, 107, 57);
+    font-size: 25px;
+    padding-top: 5px;
+}
+input,textarea{
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 20px; 
+    width: 100%;
+}
+button{
+    background-color: rgb(245, 107, 57);
+    color: white;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-top: 10px;    
+}
+.contain-details-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20%;
+   
+}
+
+.contact-info,.contact-social-media{
+    border: 2px solid rgb(245, 107, 57);
+    font-size: 20px;  
+    padding-left: 20px; 
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+.footer{
+    color: white;
+    background-color: rgb(245, 107, 57);
+    text-align: center;
+}
+
+ @media (width<480px) {
+    .contact-container{
+        flex-direction: column;
+        justify-content: center;
+        
+    }
+    .contact-form,.contact-details-container{
+        width: 80%;
+    }
+
+    .service-card{
+        flex-direction: column;
+        align-items: center;
+        width:80%;
+        gap: 20px;
+    }
+
+} 
+
+

@@ -1,0 +1,47 @@
+.Input-Container{
+    background-color: white;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    margin-top: 20%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+input{
+    font-size: 20px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 5px;
+    border-color: #FAD691;
+}
+button{
+    font-size: 20px;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.add-btn{
+    background-color: green;
+    color: white;
+}
+.clear-btn{
+    background-color: red;
+    color: white;
+}
+.Task-Container{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+@media (max-width: 768px) {
+    input{
+       font-size: 15px;
+    }
+
+    button{
+        font-size: 15px;
+        padding-left: 2px;
+        padding-right: 2px;
+    }
+}
