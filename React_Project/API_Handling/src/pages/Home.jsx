@@ -1,29 +1,12 @@
-import React, { useEffect, useState } from "react";
-import axios from "axios";
-import { fetchRecipes } from "../service/api";
-import Card from "../component/Card";
-function Home(){
+import React from "react";
+import BasicTable from "../component/Table";
 
-    const[recipesData,setRecipesData]=useState([]);
-    const api='https://dummyjson.com/recipes';
-     useEffect(()=>{
-        fetchDish()
-    },[]);
-     const fetchDish=async()=>{
-     const response=await axios.get(api);
-     setRecipesData(response.data.recipes);
-   }
-      
-
-    return(
+function Home (){
+    return (
     <>
-    {
-        recipesData.map((cur)=>{return(<Card recipe={cur}/>)
-        })
-    }
-
+    <BasicTable/>
     </>
-);
-};
+    );
+}
 
 export default Home;
