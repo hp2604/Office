@@ -3,13 +3,9 @@ import { createBrowserRouter } from "react-router-dom";
 import Login from "../Pages/Login";
 import ProtectedRoute from "../ProtectedRoute/ProtectedRoute";
 import ContextProvider from "../Context/UserContext";
-import SellerDashBoard from "../Pages/SellerDashBoard";
-import SellerProfile from "../Pages/SellerProfile";
-import BuyerDashBoard from "../Pages/BuyerDashBoard";
-import BuyerProfile from "../Pages/BuyerProfile";
-import AdminDashBoard from "../Pages/AdminDashBoard";
-import AdminProfile from "../Pages/AdminProfile";
 import Home from "../Pages/Home";
+import { DashBoard } from "../Component/DashBoard";
+import ProfileCard from "../Component/ProfileCard";
 
 export const route=createBrowserRouter([
 
@@ -41,7 +37,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['admin']}>
               <ContextProvider>
-                <AdminDashBoard/>
+                <DashBoard/>
             </ContextProvider>
         </ProtectedRoute>
     )
@@ -51,7 +47,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['admin']}>
               <ContextProvider>
-                <AdminProfile/>
+                <ProfileCard/>
             </ContextProvider>
         </ProtectedRoute>
     )
@@ -63,7 +59,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['seller']}>
               <ContextProvider>
-                <SellerDashBoard/>
+                 <DashBoard/>
             </ContextProvider>
         </ProtectedRoute>
     )
@@ -74,7 +70,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['seller']}>
               <ContextProvider>
-                <SellerProfile/>
+                <ProfileCard/>
             </ContextProvider>
         </ProtectedRoute>
     )
@@ -85,7 +81,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['buyer']}>
               <ContextProvider>
-                <BuyerDashBoard/>
+                 <DashBoard/>
             </ContextProvider>
         </ProtectedRoute>
     )
@@ -96,7 +92,7 @@ export const route=createBrowserRouter([
     element: (
         <ProtectedRoute allowedRole={['buyer']}>
               <ContextProvider>
-                <BuyerProfile/>
+                <ProfileCard/>
             </ContextProvider>
         </ProtectedRoute>
     )
