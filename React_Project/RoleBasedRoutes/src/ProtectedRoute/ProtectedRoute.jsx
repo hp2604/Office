@@ -3,7 +3,7 @@ import { Auth } from "../Auth/Authentication";
 import { Navigate, Outlet } from "react-router-dom";
 import Swal from "sweetalert2";
 
-function ProtectedRoute({ children, allowedRole }) {
+export default function ProtectedRoutes({ children, allowedRole }) {
   if (!Auth(allowedRole)) {
     Swal.fire({
       icon: "error",
@@ -15,4 +15,4 @@ function ProtectedRoute({ children, allowedRole }) {
   return children;
 }
 
-export default ProtectedRoute;
+

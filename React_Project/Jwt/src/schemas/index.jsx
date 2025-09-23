@@ -5,3 +5,8 @@ export const SignUpschema=Yup.object({
     email:Yup.string().email().required('Please Enter the Email'),
     password: Yup.string().min(8).required("Enter the Password")
 })
+
+export const SignInSchema=Yup.object({
+   email:Yup.string().email().required('Please Enter the Email'),
+    password:Yup.string().min(8).required("Enter the Password")
+})

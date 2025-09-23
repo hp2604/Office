@@ -23,25 +23,27 @@ import { useNavigate } from "react-router-dom";
 import { SignUpschema } from "../schemas";
 import { signup } from "../service/AuthService";
 import Loader from "../component/Loader";
-
+import Swal from "sweetalert2";
 
 // Inital Values of Data
 const initialValue = {
   name: "",
   email: "",
   password: "",
-  avatar: "https://picsum.photos/800"
+  avatar: "https://picsum.photos/800",
 };
 
 function SignUp() {
   //State of show Password
   const [showPassword, setShowPassword] = useState(false);
 
+  // Navigate
+  const navigate = useNavigate();
   //State of Loader
   const [isLoading, setIsLoading] = useState(false);
 
   //Function to handle state show Password
-  const handleClickShowPassword = () => setShowPassword((show) => !show);
+  const handleClickShowPassword = () => setShowPassword(!showPassword);
 
   // Formik Fields
   const { values, handleChange, handleSubmit, errors, touched } = useFormik({
@@ -50,7 +52,14 @@ function SignUp() {
     onSubmit: async (values) => {
       setIsLoading(true);
       const code = await signup(values);
-      setIsLoading(false)
+      setIsLoading(false);
+      if (code == 201) {
+        Swal.fire({
+          icon: "success",
+          title: "Account Created ",
+        });
+        navigate("/");
+      }
     },
   });
 
@@ -137,6 +146,7 @@ function SignUp() {
                             ? "hide the password"
                             : "display the password"
                         }
+                        onClick={handleClickShowPassword}
                       >
                         {showPassword ? <VisibilityOff /> : <Visibility />}
                       </IconButton>
